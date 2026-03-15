@@ -74,11 +74,6 @@ database="student_db"
 python main.py
 
 ## Screenshots
-Add screenshots of the application here:
-LoginScreen
-Dashboard Interface
-Student Table
-Analytics Chart
 
 Author
 Mahavir Ravindra Patil
